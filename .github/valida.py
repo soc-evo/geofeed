@@ -5,7 +5,8 @@ NOSSOS = [ipaddress.ip_network(p) for p in [
     "177.131.5.0/24",
     "143.0.20.0/22",
     "186.194.248.0/22",
-    "189.90.204.0/24"
+    "189.90.204.0/24",
+    "189.90.204.0/32"
 ]]
 
 # Aceita uma pasta (padrao: geofeeds) ou um arquivo .csv
