@@ -2,6 +2,7 @@ import csv, ipaddress, re, sys
 
 NOSSOS = [ipaddress.ip_network(p) for p in [
     "177.131.5.0/24",
+    "143.0.20.0/22"
 ]]
 
 erros, vistos, linhas = [], set(), 0
